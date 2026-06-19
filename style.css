@@ -1,0 +1,422 @@
+.navbar{
+    color: black;
+    background-color: transparent !important;
+}
+.navbar-brand{
+    font-size: 40px;
+    font-weight: 100;
+    text-transform: uppercase;
+    
+}
+.navbar-nav{
+   margin-left: 150px;
+}
+.nav-item{
+    margin-right: 25px;
+    text-transform: uppercase;
+}
+.nav-link{
+    color: white !important;
+    font-size: 15px;
+}
+.carousel-content{
+    position: absolute;
+    top: 55%;
+    left: 52%;
+    transform: translateY(-50%);
+    color: white;
+}
+.heading1{
+    font-size: 60px;
+    text-transform: uppercase;
+     letter-spacing: 10px;
+      font-weight: 400;
+    font-family: 'Cinzel', serif;
+}
+.span01{
+    font-size: 20px;
+}
+.para1{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+.btn-primary{
+    background-color: transparent !important;
+    border: 0.5px solid white;
+    color: white !important;
+    font-family: 'Montserrat', sans-serif;
+    width: 60%;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+.btn-primary:hover{
+    background-color: transparent !important;
+    color: white !important;
+    border: 0.5px solid white !important;
+}
+.s2-heading1{
+    font-size: 60px;
+    font-family: 'Cormorant Garamond', serif ;
+    font-weight: 500;
+    color: white;
+}
+.section2{
+    background-image: url('images/nilahfashion/carousel-banner.webp');
+    background-position: center;
+    background-size: cover;
+}
+.s2-para1{
+    color: #BC9A85;
+    font-size: 17px;
+    width: 80%;
+}
+.b1{
+    width: 40% !important;
+    font-size: 14px;
+    border: 1px solid #BC9A85;
+}
+.image1{
+    width: 100%;
+    height: auto;
+}
+.image2{
+    margin-top: -60px;
+    width: 100%;
+    height: auto;
+}
+.section3{
+    background-color: #E2D8CF;
+}
+.s3-h1{
+    font-size: 45px;
+    color: black;
+}
+.s3-text{
+    margin-left: 20%;
+    margin-top: -40%;
+}
+.b2{
+    width: 95% !important;
+    color: black !important;
+    border: 0.5px solid black !important;
+}
+.s3-p1{
+    width: 100% !important;
+}
+.image3{
+      width: 70%;
+      margin-top:40%;
+      margin-left: 20%;
+}
+.prize{
+    line-height: 0;
+    font-weight: bold;
+    color: #BC9A85;
+}
+.card-box{
+    position: relative;
+    width: 95%;
+    overflow: hidden;
+}
+
+.card-box img{
+    width: 100%;
+    transition: 0.5s;
+}
+
+
+.img2{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+
+.icons{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    
+    opacity: 0;
+    transition: 0.5s;
+}
+
+
+.card-box:hover .img2{
+    opacity: 1;
+}
+
+.card-box:hover .icons{
+    opacity: 1;
+}
+.icon-btn{
+    border-radius: 50%;
+    background-color: white;
+}
+.icon{
+   color:black;
+   font-size: 20px;
+}
+.icon:hover{
+    color: white !important;
+}
+.icon-btn:hover{
+    background-color: #BC9A85 !important;
+    color: white !important;
+}
+.b3{
+    margin-top: 30px;
+    width: 20%;
+    border: 1px solid #BC9A85;
+    color: black !important;
+    font-size: 15px;
+    letter-spacing: 5px !important;
+}
+.b3:hover{
+    background-color: black !important;
+    color: white !important;
+}
+.fashion-marquee{
+    font-size: 20px;
+    font-family: 'Cinzel', serif;
+    
+    color: #5f5f5f;
+  
+    padding: 20px 0;
+    font-style: italic;
+}
+.fashion-marquee{
+    line-height: 1;
+}
+.second-image{
+    width: 100%;
+    height: auto;
+}
+.white-text{
+    font-size: 35px;
+    position: absolute;
+    color: white;
+    transform: translateY(-50%);
+    margin-top: -70px;
+    margin-left: 20px;
+    font-family: 'Cormorant Garamond', serif;
+}
+.img-box{
+    background-image: url('images/nilahfashion/design-banner-image.webp');
+    background-position: center;
+    background-size:cover;
+   
+}
+.unique-text{
+    font-size: 70px;
+    font-family: 'Cinzel', serif;
+    text-transform: uppercase;
+    color: white;
+    margin-top: 80%;
+    padding: 10px;
+    width: 50%;
+    margin-left: 10%;
+}
+.text-box{
+   background-image: url('images/nilahfashion/carousel-banner.webp');
+   background-position: center;
+    background-size:cover;
+}
+.section5{
+    background-color: #E2D8CF;
+}
+
+.s4-name{
+    font-size: 25px;
+    color: #8f5432;
+}
+
+.s4-p1{
+    color: #5b5b5b;
+}
+
+.image-box{
+    overflow: hidden;
+    border-radius: 10px; /* optional */
+}
+
+.images{
+    width: 100wh;
+    height: 100vh;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.image-box:hover .images{
+    transform: scale(1.1);
+}
+.text-color{
+    margin-top: -15% !important;
+    color:wheat !important;
+    font-size: 30px;
+}
+.section5{
+    background-color: #E2D8CF;
+}
+
+
+
+.s4-name{
+    font-size: 25px;
+    color: #8f5432;
+}
+
+.s4-p1{
+    color: #5b5b5b;
+}
+
+/* Banner */
+
+.image-box{
+    position: relative;
+    overflow: hidden;
+}
+
+.images{
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.6s ease;
+    object-fit: cover !important;
+}
+
+.image-box:hover .images{
+    transform: scale(1.1);
+}
+
+
+
+.banner-content{
+    position: absolute;
+    top: 70%;
+    left: 40px;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.text-color{
+    color: white;
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom: 15px;
+    font-family: serif;
+}
+
+.big-text{
+    color: white;
+    font-size: 120px;
+    line-height: 1;
+    margin-bottom: 25px;
+    font-weight: 400;
+    font-family: serif;
+}
+
+.b-t2{
+    color: white;
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    font-weight: 400;
+    font-family: serif;
+    max-width: 450px;
+}
+
+
+
+.b5{
+    background-color: #8f5432 !important;
+    border: none !important;
+    color: white !important;
+    padding: 14px 35px !important;
+    letter-spacing: 4px;
+    font-size: 14px !important;
+    border-radius: 0 !important;
+}
+
+.b5:hover{
+    background-color: #BC9A85 !important;
+}
+
+
+
+@media screen and (max-width:768px){
+
+    .banner-content{
+        left: 20px;
+    }
+
+    .big-text{
+        font-size: 70px;
+    }
+
+    .b-t2{
+        font-size: 40px;
+    }
+
+    .text-color{
+        font-size: 18px;
+    }
+
+    .b5{
+        padding: 10px 25px !important;
+    }
+}
+.labels{
+    width: 20% !important;
+    height: 20% !important;
+}
+.sign-para{
+    font-size: 50px;
+}
+.email-input{
+    border-bottom: 1px solid #8f5432 !important;
+    border: 0px;
+    background-color: transparent !important;
+    width: 40%;
+}
+.email-input::placeholder{
+    color:  black;
+}
+.label{
+    width: 30%;
+    height: 30%;
+}
+.line{
+    border: 1px solid black;
+}
+.footer{
+    background-color: #E2D8CF;
+}
+.footer-logo{
+    width: 50%;
+    height: 50%;
+}
+.footer-heading{
+    color: #5b5b5b;
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family:'Cinzel', serif;
+}
+.footer-text{
+    color: #5f5f5f;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    font-family:  "Poppins", sans-serif;
+    
+}
+.footer-text:hover{
+    color: #BD9B65 !important;
+}
+.payment-imge{
+    width: 20%;
+    height: 20%;
+}
